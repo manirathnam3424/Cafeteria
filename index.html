@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chennai's kafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee&family=Italianno&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Patrick+Hand+SC&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="project.js">
+</head>
+
+<body>
+
+    <div class="container1">
+        <h1><u>Chennai's Super Kafe</u></h1><br><br><br>
+        <p>Let's brew some magic together! <br> Welcome to the brand of Chennai's Super Kafe! <br>We serve the best
+            coffee in town.<br>Den's Raising</p>
+
+    </div>
+
+    <div class="collage btn-group">
+        <input class="search" type="text" placeholder="Search your favorite items for more...">
+        <button class="btn btn-secondary">Search</button>
+
+        <!-- make the side div to open up -->
+
+    </div>
+
+
+    <div class="cart-section">
+        <button class="btn btn-primary">Your Cart</button>
+        <div id="cartDropdown"
+            style="display:none; position:absolute; right:1rem; top:4.5rem; width:280px; max-height:1000px; overflow:auto; border:1px solid #ccc; background:#fff; box-shadow:0 4px 12px rgba(0,0,0,.15); padding:.75rem; z-index:10;">
+            <h5>Your Cart</h5>
+            <div id="cartItems">
+                <p>No items yet.</p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="Card1.jpeg" alt="Coffee image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card1.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>COFFEE</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="Card5.jpeg" alt="burger image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card5.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>BURGERS</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="Card2.jpeg" alt="Tea image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card2.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>TEA</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="Card9.jpeg" alt="fries image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card9.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>FRENCH FRIES</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="Card3.jpeg" alt="ice-cream image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card3.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>ICE-CREAM</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="Card4.jpeg" alt="cake image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card4.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>CAKES</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+
+
+        <div class="card">
+            <img src="Card6.jpeg" alt="coke image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card6.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>COKE</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="Card7.jpeg" alt="juice image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card7.jpeg" alt="wraps"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>FRESH JUICES</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="Card8.jpeg" alt="pizza image" style="width: 100%; height: 200px;">
+            <!-- <img src="Card8.jpeg" class="img-fluid" alt="wraps" style="width: 100%; height: 200px;"> -->
+            <div class="card-body">
+                <h5 class="card-title"><b>PIZZA</b></h5>
+                <p>Blah! Blah! Blah!</p>
+
+                <div class="btn-group">
+                    <button class="btn btn-secondary">-</button>
+                    <button class="btn btn-secondary">+</button>
+                </div>
+                <button id="addition" class="btn btn-primary">Add</button>
+
+                <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+            </div>
+        </div>
+
+
+        <div class="lastcard">
+            <div class="card">
+                <img src="Card10.jpeg" alt="wraps image" style="width: 100%; height: 200px;">
+                <!-- <img src="Card10.jpeg" alt="wraps"> -->
+                <div class="card-body">
+                    <h5 class="card-title"><b>WRAPS</b></h5>
+                    <p>Blah! Blah! Blah!</p>
+
+                    <div class="btn-group">
+                        <button class="btn btn-secondary">-</button>
+                        <button class="btn btn-secondary">+</button>
+                    </div>
+                    <button id="addition" class="btn btn-primary">Add</button>
+
+                    <!-- <a href="#" class="btn btn-warning">Add to Cart</a> -->
+
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2023 Cafeteria. All rights reserved.,<br>
+            MA Chidhambaram stadium, Chepauk, Chennai - 600005. <br>
+            Contact: 783 931 9948
+        </p>
+    </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js"
+        referrerpolicy="no-referrer"></script>
+    <script src="./project.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+
+        const menuItems = [
+            { name: "COFFEE", price: 80 },
+            { name: "BURGERS", price: 120 },
+            { name: "TEA", price: 40 },
+            { name: "FRENCH FRIES", price: 60 },
+            { name: "ICE-CREAM", price: 90 },
+            { name: "CAKES", price: 150 },
+            { name: "COKE", price: 50 },
+            { name: "FRESH JUICES", price: 70 },
+            { name: "PIZZA", price: 200 },
+            { name: "WRAPS", price: 110 },
+        ]
+
+
+        const cart = {}
+
+
+        function setupCards() {
+            const cards = document.querySelectorAll(".card")
+
+            cards.forEach((card, index) => {
+                const item = menuItems[index]
+                if (!item) return
+
+
+                const minusBtn = card.querySelectorAll(".btn-secondary")[0]
+                const plusBtn = card.querySelectorAll(".btn-secondary")[1]
+                const addBtn = card.querySelector(".btn-primary")
+                const titleEl = card.querySelector(".card-title")
+
+
+
+                const qtyDisplay = document.createElement("span")
+                qtyDisplay.textContent = "0"
+                qtyDisplay.style.cssText =
+                    "min-width:28px; text-align:center; font-weight:bold; font-family:'Times New Roman',serif;"
+
+
+                addBtn.parentElement.insertBefore(qtyDisplay, addBtn)
+
+                let qty = 0
+
+                minusBtn.addEventListener("click", () => {
+                    if (qty > 0) qty--
+                    qtyDisplay.textContent = qty
+                })
+
+                plusBtn.addEventListener("click", () => {
+                    qty++
+                    qtyDisplay.textContent = qty
+                })
+
+                addBtn.addEventListener("click", () => {
+                    if (qty === 0) {
+                        alert(`Please select a quantity for ${item.name} first!`)
+                        return
+                    }
+                    cart[item.name] = (cart[item.name] || 0) + qty
+                    qty = 0
+                    qtyDisplay.textContent = "0"
+                    renderCart()
+                    alert(`${item.name} added to cart!`)
+                })
+
+
+                card.dataset.itemName = item.name
+            })
+        }
+
+
+
+        function renderCart() {
+            const cartItemsDiv = document.getElementById("cartItems")
+            const keys = Object.keys(cart).filter(k => cart[k] > 0)
+
+            if (keys.length === 0) {
+                cartItemsDiv.innerHTML = "<p>No items yet.</p>"
+                return
+            }
+
+            let total = 0
+            let html = "<ul style='list-style:none; padding:0; margin:0;'>"
+
+            keys.forEach(name => {
+                const item = menuItems.find(m => m.name === name)
+                const lineTotal = item.price * cart[name]
+                total += lineTotal
+                html += `
+      <li style="display:flex; justify-content:space-between; align-items:center;
+                 padding:6px 0; border-bottom:1px solid #eee; font-family:'Times New Roman',serif;">
+        <span>${name} x${cart[name]}</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span>₹${lineTotal}</span>
+          <button onclick="removeFromCart('${name}')"
+            style="background:red; color:white; border:none; border-radius:4px;
+                   padding:2px 7px; cursor:pointer; font-size:12px;">✕</button>
+        </div>
+      </li>`;
+            })
+
+            html += `</ul>
+    <div style="margin-top:10px; font-weight:bold; font-family:'Times New Roman',serif;
+                border-top:2px solid #333; padding-top:8px;">
+      Total: ₹${total}
+    </div>
+    <button onclick="placeOrder()"
+      style="margin-top:10px; width:100%; padding:8px; background:darkblue;
+             color:white; border:none; border-radius:6px; cursor:pointer;
+             font-family:'Times New Roman',serif; font-size:15px;">
+      Place Order
+    </button>`;
+
+            cartItemsDiv.innerHTML = html
+        }
+
+
+        function removeFromCart(name) {
+            delete cart[name]
+            renderCart()
+        }
+
+
+        function placeOrder() {
+            const keys = Object.keys(cart).filter(k => cart[k] > 0)
+            if (keys.length === 0) {
+                alert("Your cart is empty!")
+                return
+            }
+            const summary = keys.map(k => `${k} x${cart[k]}`).join(", ")
+            alert(`Order placed!\n${summary}\n\nThank you for visiting Chennai's Super Kafe!`)
+            Object.keys(cart).forEach(k => delete cart[k])
+            renderCart()
+            document.getElementById("cartDropdown").style.display = "none"
+        }
+
+
+        function setupCartToggle() {
+            const cartBtn = document.querySelector(".cart-section .btn-primary")
+            const cartDropdown = document.getElementById("cartDropdown")
+
+            cartBtn.addEventListener("click", (e) => {
+                e.stopPropagation()
+                const isVisible = cartDropdown.style.display === "block"
+                cartDropdown.style.display = isVisible ? "none" : "block"
+            })
+
+
+            document.addEventListener("click", (e) => {
+                if (!cartDropdown.contains(e.target) && e.target !== cartBtn) {
+                    cartDropdown.style.display = "none"
+                }
+            })
+        }
+
+
+        function setupSearch() {
+            const searchInput = document.querySelector(".search")
+            const searchBtn = document.querySelector(".collage .btn-secondary")
+
+            function filterCards() {
+                const query = searchInput.value.trim().toLowerCase()
+                document.querySelectorAll(".card").forEach(card => {
+                    const name = (card.dataset.itemName || "").toLowerCase()
+                    card.closest(".lastcard")
+                        ? (card.closest(".lastcard").style.display = name.includes(query) ? "" : "none")
+                        : (card.style.display = name.includes(query) ? "" : "none")
+                })
+            }
+            searchInput.addEventListener("input", filterCards)
+            searchBtn.addEventListener("click", filterCards)
+
+
+            searchInput.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") {
+                    searchInput.value = ""
+                    filterCards()
+                }
+            })
+        }
+
+
+        document.addEventListener("DOMContentLoaded", () => {
+            setupCards()
+            setupCartToggle()
+            setupSearch()
+        })
+    </script>
+
+
+
+</body>
+
+</html>
